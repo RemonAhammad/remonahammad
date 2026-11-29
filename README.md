@@ -49,7 +49,6 @@
 -  Architecting a multi-tenant **restaurant ordering & operations platform** for a remote client — Flutter mobile/desktop apps + Rust backend services + WebRTC video calling
 -  5+ years in **Flutter cross-platform** development and 2.5+ years shipping **Rust** in production — pairing Rust backends with Flutter frontends through raw `dart:ffi` and Protobuf
 -  Specialized in **real-time communications**: WebRTC signaling, SDP negotiation, TURN/STUN NAT traversal, WebSocket, gRPC, libp2p P2P
--  Published **[`animation_search_bar`](https://pub.dev/packages/animation_search_bar)** on pub.dev — customizable animated search bar widget supporting all 6 Flutter platforms (105 likes, 130 pub points)
 -  I publish development content on **[YouTube](https://www.youtube.com/channel/UCo7eZmGvKyGsIpVPtkLxfjA)**
 -  Reach me at **[remonahammad@gmail.com](mailto:remonahammad@gmail.com)** or on **[LinkedIn](https://www.linkedin.com/in/remonahammad/)**
 -  I love playing **Badminton**
@@ -57,9 +56,24 @@
 
 ---
 
-###  Featured Projects
-
+###  Open source
 <table>
+  <tr>
+    <td width="34%"><b> Micro Seller</b><br/><sub>Flutter · Riverpod 3 · Isar · Google Drive API</sub></td>
+    <td>Local-first inventory & order management app for small sellers. Orders, Stock with variants, Returns, Customers, Suppliers, Reports, PDF invoices, Google Drive backup. <br/><a href="https://github.com/microseller/microseller">GitHub</a> · <a href="https://play.google.com/store/apps/details?id=com.blackshadowsoftware.micro_seller">Google Play</a></td>
+  </tr>
+  <tr>
+    <td><b> animation_search_bar</b><br/><sub>Flutter · pub.dev</sub></td>
+    <td>Published Flutter package — customizable animated search bar widget supporting all <b>6 Flutter platforms</b>. <b>105 likes · 130 pub points.</b><br/><a href="https://pub.dev/packages/animation_search_bar">pub.dev</a></td>
+  </tr>
+</table>
+
+###  Featured Projects
+<table>
+  <tr>
+    <td><b> Micro Seller</b><br/><sub>Flutter · Riverpod 3 · Isar · Google Drive API</sub></td>
+    <td>Local-first inventory & order management app for small sellers. Orders, stock with variants, returns, customer credit ledger, suppliers, cash register and reports, plus Unicode-safe PDF invoices, catalog sharing and Google Drive backup. <b>12 languages</b>, Android & iOS. <a href="https://play.google.com/store/apps/details?id=com.blackshadowsoftware.micro_seller">Google Play</a> · <a href="https://github.com/microseller/microseller">GitHub</a></td>
+  </tr>
   <tr>
     <td width="34%"><b> TrackForce</b><br/><sub>Rust · Tauri v2 · Flutter · ClickHouse</sub></td>
     <td>Cross-platform employee monitoring on macOS / Windows / Linux. <b>57 Tauri IPC commands</b>, ClickHouse OLAP backend, <b>45+ REST endpoints + WebSocket</b> activity streaming, code-signed & notarized DMG.</td>
