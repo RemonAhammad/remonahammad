@@ -70,10 +70,10 @@
 
 ###  Featured Projects
 <table>
-  <tr>
+  <!-- <tr>
     <td><b> Micro Seller</b><br/><sub>Flutter · Riverpod 3 · Isar · Google Drive API</sub></td>
     <td>Local-first inventory & order management app for small sellers. Orders, stock with variants, returns, customer credit ledger, suppliers, cash register and reports, plus Unicode-safe PDF invoices, catalog sharing and Google Drive backup. <b>12 languages</b>, Android & iOS. <a href="https://play.google.com/store/apps/details?id=com.blackshadowsoftware.micro_seller">Google Play</a> · <a href="https://github.com/microseller/microseller">GitHub</a></td>
-  </tr>
+  </tr> -->
   <tr>
     <td width="34%"><b> TrackForce</b><br/><sub>Rust · Tauri v2 · Flutter · ClickHouse</sub></td>
     <td>Cross-platform employee monitoring on macOS / Windows / Linux. <b>57 Tauri IPC commands</b>, ClickHouse OLAP backend, <b>45+ REST endpoints + WebSocket</b> activity streaming, code-signed & notarized DMG.</td>
@@ -98,10 +98,10 @@
     <td><b> Gym ERP Suite</b><br/><sub>Flutter · Rust · Axum · PostgreSQL</sub></td>
     <td>End-to-end business platform with Rust backend, Flutter cross-platform app, and web frontend covering membership, operations, and reporting.</td>
   </tr>
-  <tr>
+  <!-- <tr>
     <td><b> animation_search_bar</b><br/><sub>Flutter · pub.dev</sub></td>
     <td>Published Flutter package — customizable animated search bar widget supporting all <b>6 Flutter platforms</b>. <b>105 likes · 130 pub points.</b></td>
-  </tr>
+  </tr> -->
 </table>
 
 ---
